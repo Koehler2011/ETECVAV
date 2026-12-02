@@ -1,0 +1,245 @@
+<!-- Declaração de uso de IA:
+Ferramenta 1: Gemini.
+Etapa: Desenvolvimento do código e estilização.
+Finalidade: Puxar cards e outras funções do bootstrap 5, além de auxiliar na estilização (CSS) e transformação para mobile first.
+Validação: Código analizado, testado, e aprovado pela dupla
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes &amp; Legados</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">
+                <i class="bi bi-vinyl-fill me-2 text-warning"></i>Raízes <span>&amp;</span> Legados
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse mt-2 mt-lg-0" id="menu">
+                <ul class="navbar-nav ms-auto text-center text-lg-start gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sertanejo">Sertanejo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pagode">Pagode</a></li>
+                    <li class="nav-item"><a class="nav-link" href="referencias.html">Referências</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-secao py-5 border-bottom border-secondary">
+        <div class="container py-lg-3 text-center text-lg-start">
+            <h1 class="fw-bold display-6 display-md-5">
+                Ícones do <span class="destaque-ouro">sertanejo</span> e do <span class="destaque-ouro">pagode</span>
+            </h1>
+            <p class="text-light opacity-75 mt-3 mb-4">
+                Cantores e cantoras que marcaram época, entre nomes eternos e artistas vivos de trajetória marcante.
+            </p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center justify-content-lg-start">
+                <a href="#sertanejo" class="btn btn-warning fw-semibold px-4">Sertanejo</a>
+                <a href="#pagode" class="btn btn-outline-light px-4">Pagode</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="sertanejo" class="py-5 border-bottom border-secondary">
+        <div class="container">
+            <h2 class="h4 destaque-ouro fw-bold mb-2">Sertanejo</h2>
+            <p class="text-light opacity-75 mb-4">
+                Estilo musical nascido da música caipira e da viola, que evoluiu para duplas românticas e vertentes
+                modernas. No Brasil, tem forte importância cultural e econômica por retratar o cotidiano, os amores e as
+                raízes do interior e das grandes cidades.
+            </p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/Leandro.jpeg" class="card-img-top foto-artista" alt="Leandro">
+                        <div class="card-body">
+                            <span class="badge text-bg-secondary mb-2">Falecido</span>
+                            <h3 class="h6 card-title fw-bold">Leandro</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famoso pela voz grave e afinada na dupla Leandro &amp; Leonardo, com sucessos massivos
+                                nos anos 1990 como "Entre Tapas e Beijos" e "Pense em Mim".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/marilia.jpg" class="card-img-top foto-artista" alt="Marília Mendonça">
+                        <div class="card-body">
+                            <span class="badge text-bg-secondary mb-2">Falecida</span>
+                            <h3 class="h6 card-title fw-bold">Marília Mendonça</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Conhecida como a "Rainha da Sofrência", revolucionou o sertanejo e op feminejo com
+                                composições
+                                diretas, falando de traições e prostitutas, conquistou o Brasil em pouco tempo e se
+                                tornou uma das cantoras mais famosas desta geração. Mesmo com sua morte trágica ela
+                                ainda vive no coração de muitos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/cristiano.jpeg" class="card-img-top foto-artista" alt="Cristiano Araújo">
+                        <div class="card-body">
+                            <span class="badge text-bg-secondary mb-2">Falecido</span>
+                            <h3 class="h6 card-title fw-bold">Cristiano Araújo</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famoso por impulsionar o sertanejo universitário com carisma, presença de palco e hits
+                                como "Efeitos" e "Caso Indefinido".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/luan.jpg" class="card-img-top foto-artista" alt="Luan Santana">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Luan Santana</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famoso por popularizar o sertanejo pop e universitário desde o fim dos anos 2000, com
+                                sucessos como "Meteoro", "Sinais" e "Te Esperando". Com um repertório romântico e focado
+                                para um pessoal mais jovem, desde a época do "O Gurizinho", ele vem conquitando o
+                                Brasil!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/h&j.jpeg" class="card-img-top foto-artista" alt="Henrique &amp; Juliano">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Henrique &amp; Juliano</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famosos por lotarem estádios e dominarem o sertanejo com sucessos como "Cuida Bem Dela",
+                                "Liberdade Provisória" e "Arranhão". Há mais e 10 anos eles estão no top cantores
+                                sertanejos, tendo gravado inúmeras músicas que estão sempre na boca do povo!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/zn&c.png" class="card-img-top foto-artista" alt="Zé Neto &amp; Cristiano">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Zé Neto &amp; Cristiano</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Conhecidos por arrastarem multidões e trazerem uma energia contagiante para o palco, Zé
+                                Neto & Cristiano formam uma das duplas sertanejas mais queridas e influentes do Brasil.
+                                Donos de vozes potentes e de uma sintonia inconfundível, eles conquistaram o coração dos
+                                fãs com um repertório repleto de grandes sucessos que embalam histórias de amor e de
+                                boteco, como "Largado às Traças", "Notificação Preferida" e "Bebi Minha Bicicleta".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/jorge-mateus.jpg" class="card-img-top foto-artista" alt="Jorge &amp; Mateus">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Jorge &amp; Mateus</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famosos por impulsionarem o sertanejo universitário desde os anos 2000, Jorge & Mateus
+                                conquistaram o Brasil com uma mistura de romantismo e energia contagiante, emplacando
+                                sucessos atemporais como "Pode Chorar", "Amo Noite e Dia" e "Sosseguei".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pagode" class="py-5">
+        <div class="container">
+            <h2 class="h4 destaque-ouro fw-bold mb-2">Pagode</h2>
+            <p class="text-light opacity-75 mb-4">
+                Vertente do samba surgida nas rodas de fundo de quintal, com instrumentos como tantã, banjo e repique de
+                mão. No Brasil, é essencial por democratizar o samba, revelar grandes compositores e embalar encontros e
+                celebrações populares.
+            </p>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/beth.jpeg" class="card-img-top foto-artista" alt="Beth Carvalho">
+                        <div class="card-body">
+                            <span class="badge text-bg-secondary mb-2">Falecida</span>
+                            <h3 class="h6 card-title fw-bold">Beth Carvalho</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famosa como a "Madrinha do Samba", projetou nomes históricos do gênero e eternizou
+                                clássicos como "Vou Festejar".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/almir.jpg" class="card-img-top foto-artista" alt="Almir Guineto">
+                        <div class="card-body">
+                            <span class="badge text-bg-secondary mb-2">Falecido</span>
+                            <h3 class="h6 card-title fw-bold">Almir Guineto</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famoso por ajudar a modernizar o pagode com o banjo e composições marcantes como
+                                "Conselho" e "Caxambu".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/gordao.jpeg" class="card-img-top foto-artista" alt="Grupo Menos é Mais">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Grupo Menos é Mais</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Famoso por impulsionar o pagode atual com rodas de samba, regravações de sucesso e
+                                músicas como "Lapada Dela" e "Vai Me Dando Corda".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-artista text-light h-100">
+                        <img src="img/ferrugem.jpg" class="card-img-top foto-artista" alt="Ferrugem">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">Vivo</span>
+                            <h3 class="h6 card-title fw-bold">Ferrugem</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Um dos maiores nomes do pagode atual, conhecido pela voz marcante e sucessos como
+                                "Pirata e Tesouro",
+                                "Atrasadinha" e "Sinto Sua Falta".
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-dark border-top border-secondary text-center">
+        <div class="container">
+            <p class="small text-secondary mb-0">Raízes &amp; Legados</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
